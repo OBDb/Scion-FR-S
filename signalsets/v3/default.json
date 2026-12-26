@@ -302,6 +302,10 @@
   "signals": [
     {"id": "FRS_STEER_ANGLE", "path": "Control", "fmt": { "len": 16, "max": 32767, "min": -32767, "sign": true, "unit": "degrees" }, "name": "Steering wheel angle"}
   ]},
+{ "hdr": "7C0", "rax": "7C8", "dbg": true, "cmd": {"21": "29"}, "freq": 15, "filter": { "from": 2013, "to": 2016 },
+  "signals": [
+    {"id": "FRS_FLI_VOL", "path": "Fuel", "fmt": { "len": 8, "max": 127.5, "div": 2, "unit": "liters" }, "name": "Indicated fuel volume"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "01"}, "freq": 5, "dbgfilter": { "to": 2013, "from": 2015 },
   "signals": [
     {"id": "FRS_EOT", "path": "Engine", "fmt": {"bix": 224, "len": 8, "max": 215, "add": -40, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
